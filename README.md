@@ -19,7 +19,7 @@ wirelessly.
 2. **pdf_to_bin_app**: Converts PDFs to .bin image files. Has server and web interface as well as command-line executable.
 
 ##  Author
-I'm Panagiotis Mentis and I developed this passion project as a solution to my music problems as a hobby musician.
+I'm Panagiotis Mentis and I developed this passion project as a solution to my music problems as a musician.
 
  Developer: Panagiotis Mentis - Sophomore, Computer Engineering @ Virginia Tech
 
